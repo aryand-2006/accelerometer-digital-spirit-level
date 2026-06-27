@@ -1,0 +1,29 @@
+# --- Intel Quartus Prime build artifacts ---
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hps_isw_handoff/
+hc_output/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.sld
+*.qarlog
+*.~qar
+*.qarlog
+.qsys_edit/
+
+# Keep .sof/.pof bitstreams out unless you intentionally want to share a build
+*.sof
+*.pof
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+*.swp
