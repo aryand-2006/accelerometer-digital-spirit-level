@@ -8,7 +8,7 @@ Built as a course project (EE232) at the Indian Institute of Technology Goa.
 
 ## Overview
 
-A spirit level checks whether a surface is level (horizontal) or plumb (vertical) — traditionally with a bubble in a vial of liquid. This project replaces the bubble with a synchronous sequential circuit: the FPGA continuously polls the onboard accelerometer, filters and scales the reading, and reports the exact tilt angle, which is useful anywhere precise tilt matters — construction/alignment, vehicle inclinometers, drone/robot balancing, and similar applications.
+A spirit level checks whether a surface is level (horizontal) or plumb (vertical) traditionally with a bubble in a vial of liquid. This project replaces the bubble with a synchronous sequential circuit: the FPGA continuously polls the onboard accelerometer, filters and scales the reading, and reports the exact tilt angle, which is useful anywhere precise tilt matters i.e construction/alignment, vehicle inclinometers, drone/robot balancing, and similar applications.
 
 ## Features
 
@@ -17,7 +17,7 @@ A spirit level checks whether a surface is level (horizontal) or plumb (vertical
 - Dedicated FSM for sensor init/read sequencing and angle scaling
 - Numeric angle readout on the seven-segment displays (binary → BCD → 7-seg)
 - Directional LED bar graph (5 LEDs per side) showing tilt magnitude and direction
-- Modular VHDL design — each function is its own component
+- Modular VHDL design each function is its own component
 
 ## How It Works
 
