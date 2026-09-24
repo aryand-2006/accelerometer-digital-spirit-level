@@ -92,7 +92,7 @@ These are board-specific pins hardwired in `top_level.vhd`, and differ from the 
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/accelerometer-digital-spirit-level.git
+git clone https://github.com/aryand-2006/accelerometer-digital-spirit-level.git
 cd accelerometer-digital-spirit-level
 ```
 
